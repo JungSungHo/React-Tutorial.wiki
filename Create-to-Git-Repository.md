@@ -14,3 +14,6 @@
 ### 4. Repositoyが作成されました。
 
 ![image](https://user-images.githubusercontent.com/54012726/235034832-82032cf9-b478-4198-8ef1-ff0110a7f351.png)
+
+
+### 5. [git remoteでリポジトリを【追加,削除,確認,変更】](https://www.sejuku.net/blog/71492)
